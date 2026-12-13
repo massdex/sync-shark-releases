@@ -1,0 +1,16 @@
+[
+  {
+    "version": "0.4.80",
+    "source_tag": "v0.4.80",
+    "source_commit": "26435e21868c94b7ddd7a3c4be14b5bdfbdc7b1f",
+    "date": "2026-12-13",
+    "files": {
+      "SyncShark-Setup-v0.4.80-x64.exe": "32b2e0e0bbb31749cac8ee633507db4f5d9d762fec035bd8557ee41a19669ef1",
+      "SyncShark-Setup-v0.4.80-arm64.exe": "c352a33c5c130c73b49903a1f1180706c10e7ed1fb215fb96533de09cff01ee1"
+    },
+    "ci": "https://github.com/massdex/sync-shark-public/actions/runs/49143823604",
+    "review": {
+      "verdict": "GREEN"
+    }
+  }
+]
