@@ -68,5 +68,19 @@
     "review": {
       "verdict": "GREEN"
     }
+  },
+  {
+    "version": "0.4.85",
+    "source_tag": "v0.4.85",
+    "source_commit": "fd00b6fa7ed59749f86f5222ed5e66430c01d896",
+    "date": "2026-12-14",
+    "files": {
+      "SyncShark-Setup-v0.4.85-x64.exe": "88f479c6a5efb58412ff66da87d669bca925674a50c794d53120e25637228c92",
+      "SyncShark-Setup-v0.4.85-arm64.exe": "daf22e978cbfb4dc8d762a7460690374a6585c9b7c01538ccd4ce5f8bba49f2b"
+    },
+    "ci": "https://github.com/massdex/sync-shark-public/actions/runs/49275149125",
+    "review": {
+      "verdict": "GREEN"
+    }
   }
 ]
