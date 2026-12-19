@@ -424,5 +424,19 @@
       "verdict": "GREEN"
     },
     "note": "HarmonyOS; no published binary (development-signed build installed on the test device only)"
+  },
+  {
+    "version": "0.4.104",
+    "source_tag": "v0.4.104",
+    "source_commit": "d3e3db6f8370d5b345c178d9072fa356159a50f8",
+    "date": "2026-12-19",
+    "files": {
+      "SyncShark-Setup-v0.4.104-x64.exe": "ac86030d2875615d6a50617b3d9016dcf844ff13223dcada03d0f61680ea5ca4",
+      "SyncShark-Setup-v0.4.104-arm64.exe": "b0e56461a4a8a43a1958dd4d1c1897719274d5a2045299f2675aab6b1a87c605"
+    },
+    "ci": "https://github.com/massdex/sync-shark-public/actions/runs/50453158003",
+    "review": {
+      "verdict": "GREEN"
+    }
   }
 ]
