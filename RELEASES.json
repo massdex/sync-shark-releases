@@ -412,5 +412,17 @@
     "review": {
       "verdict": "GREEN"
     }
+  },
+  {
+    "version": "0.4.104",
+    "source_tag": "harmonyos-v0.4.104",
+    "source_commit": "ce8204dfdafa32d092626ff15aa19e145efa19aa",
+    "date": "2026-12-19",
+    "files": {},
+    "ci": "local (private repository, no hosted CI): bash scripts/build.sh exit 0, bash tools/checks/all.sh exit 0, node --test 2984/2984 on a clean checkout of de5186ccb8844ee4042439c337bd93649da2aeb0 (tree 52678cd23db5e756c3e8169bd1074bb29b9f7200 = merged main tree)",
+    "review": {
+      "verdict": "GREEN"
+    },
+    "note": "HarmonyOS; no published binary (development-signed build installed on the test device only)"
   }
 ]
