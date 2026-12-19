@@ -450,5 +450,19 @@
       "verdict": "GREEN"
     },
     "note": "HarmonyOS; engine Windows 0.4.104; Quit force-exit and recovery-bin reuse; no published binary (development-signed build installed on the test device only); device acceptance pending"
+  },
+  {
+    "version": "0.4.105",
+    "source_tag": "v0.4.105",
+    "source_commit": "d090dedb6d0e6ee4bbdc743c23f89827053f3846",
+    "date": "2026-12-19",
+    "files": {
+      "SyncShark-Setup-v0.4.105-x64.exe": "5c7882ff3a90a8aac6a9f4a31fea275c051a77baf95dd076cda7e2857033f2e7",
+      "SyncShark-Setup-v0.4.105-arm64.exe": "d406118f32fb77b08d0107c419a9b5e8a0a153dd45177d6f8bb588d94175d90a"
+    },
+    "ci": "https://github.com/massdex/sync-shark-public/actions/runs/50504741702",
+    "review": {
+      "verdict": "GREEN"
+    }
   }
 ]
