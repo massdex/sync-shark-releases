@@ -506,5 +506,17 @@
     "review": {
       "verdict": "GREEN"
     }
+  },
+  {
+    "version": "0.4.105",
+    "source_tag": "harmonyos-v0.4.105",
+    "source_commit": "fef9ba6fe7dca18e4052262f6a3f78fa01385c22",
+    "date": "2026-12-20",
+    "files": {},
+    "ci": "local (private repository, no hosted CI): npm ci exit 0, bash scripts/build.sh exit 0, bash tools/checks/all.sh exit 0, node --test 3029/3029 on a clean checkout of a5e2c00d54bf4170aedb1434d8b717711e54d853 (tree 8581c6cd6b58ffd67d6d9487b5d202c55b48b771 = merged main tree)",
+    "review": {
+      "verdict": "GREEN"
+    },
+    "note": "HarmonyOS; engine Windows 0.4.105; tray rows, notices, filter and menus, Huawei Files folder open, auto-start status, single system Quit, draft-based unsaved-changes guard; no published binary (development-signed build installed on the test device only); device acceptance passed on the same code (b4fba90a)"
   }
 ]
