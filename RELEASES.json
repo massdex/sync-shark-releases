@@ -518,5 +518,17 @@
       "verdict": "GREEN"
     },
     "note": "HarmonyOS; engine Windows 0.4.105; tray rows, notices, filter and menus, Huawei Files folder open, auto-start status, single system Quit, draft-based unsaved-changes guard; no published binary (development-signed build installed on the test device only); device acceptance passed on the same code (b4fba90a)"
+  },
+  {
+    "version": "0.4.106",
+    "source_tag": "harmonyos-v0.4.106",
+    "source_commit": "9030b6a9d680a058c16aa13ec89123e78daf84a9",
+    "date": "2026-12-21",
+    "files": {},
+    "ci": "local (private repository, no hosted CI): npm ci exit 0, bash scripts/build.sh exit 0, bash tools/checks/all.sh exit 0, node --test 3030/3030 on a clean checkout of ae2f3e8f661b9e076d00e617ef6873f076a82fb0 (tree b7f009d94687a8e15f5eb30a20962effec8bc012 = merged main tree)",
+    "review": {
+      "verdict": "GREEN"
+    },
+    "note": "HarmonyOS; engine Windows 0.4.105; starts hidden in the tray when launched at system startup (signed in with a folder pair); no published binary (development-signed build installed on the test device only); device acceptance passed on the same code (4266848a)"
   }
 ]
