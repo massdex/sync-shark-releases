@@ -530,5 +530,17 @@
       "verdict": "GREEN"
     },
     "note": "HarmonyOS; engine Windows 0.4.105; starts hidden in the tray when launched at system startup (signed in with a folder pair); no published binary (development-signed build installed on the test device only); device acceptance passed on the same code (4266848a)"
+  },
+  {
+    "version": "0.4.107",
+    "source_tag": "harmonyos-v0.4.107",
+    "source_commit": "0d338711981be37737476264f11dc450f113bda4",
+    "date": "2026-12-21",
+    "files": {},
+    "ci": "local (private repository, no hosted CI): npm ci exit 0, bash scripts/build.sh exit 0, bash tools/checks/all.sh exit 0, node --test 3036/3036 on a clean checkout of 3b5484313323807b9bfbd2994f504e36a39391ba (tree 1195e7d40e39220ab0750a023ae2a450ef396fef = merged main tree)",
+    "review": {
+      "verdict": "GREEN"
+    },
+    "note": "HarmonyOS; engine Windows 0.4.105; app ID io.massdex.syncshark (uninstall the old app first); worker requests sent as plain values; pair removal without a false failure; Full Disk Access banner refresh on activation; no published binary (development-signed build installed on the test device only); device acceptance passed on the same code (00da0092)"
   }
 ]
