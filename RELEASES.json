@@ -542,5 +542,19 @@
       "verdict": "GREEN"
     },
     "note": "HarmonyOS; engine Windows 0.4.105; app ID io.massdex.syncshark (uninstall the old app first); worker requests sent as plain values; pair removal without a false failure; Full Disk Access banner refresh on activation; no published binary (development-signed build installed on the test device only); device acceptance passed on the same code (00da0092)"
+  },
+  {
+    "version": "0.4.110",
+    "source_tag": "v0.4.110",
+    "source_commit": "5b19894d00a3b580807d282b99dc6799365efe1d",
+    "date": "2026-12-22",
+    "files": {
+      "SyncShark-Setup-v0.4.110-x64.exe": "95997bd42a21cb03dae5edfda0d3260a0b288899f4f4538ca9c5f86d91c46f81",
+      "SyncShark-Setup-v0.4.110-arm64.exe": "16e46756f62ace54cb8622f92b8a3ca2e7c3966f71a90a320a58f9ee095559cd"
+    },
+    "ci": "https://github.com/massdex/sync-shark-public/actions/runs/50947999049",
+    "review": {
+      "verdict": "GREEN"
+    }
   }
 ]
