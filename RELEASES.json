@@ -556,5 +556,18 @@
     "review": {
       "verdict": "GREEN"
     }
+  },
+  {
+    "version": "0.4.108",
+    "source_tag": "harmonyos-v0.4.108",
+    "source_commit": "1338d02eb54534ef1bb19c04b31cbca686d0190c",
+    "date": "2026-12-22",
+    "files": {},
+    "ci": "local (private repository, no hosted CI): all checks exit 0, node --test 3086/3086 on a clean checkout of f4cd5c1d529903c3e46f08c226876d4cac1f7ef1 (tree 6c9b4b195bb8d66d8d8e26faea0cac52cadc5c77 = merged main tree)",
+    "review": {
+      "verdict": "GREEN",
+      "note": "joint review found no blocking defect; the one-time settings reset was accepted by the owner"
+    },
+    "note": "HarmonyOS; backup and restore; app settings kept in settings.json; optional picker build; files removed while waiting to upload no longer retried; no published binary (picker build signed with the one-year development certificate, installed on the test device only). Device trial on the same commit: update, backup, certificate change, restore, reboot, 5,050 vanishing files, 54,968-entry check and 120 changes passed. Not tested: loss of folder access, change back to the full-disk package. Known: about 6% of one core in idle bursts; one-sided untick does not sync first"
   }
 ]
