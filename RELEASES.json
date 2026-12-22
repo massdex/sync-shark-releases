@@ -581,5 +581,19 @@
       "verdict": "GREEN"
     },
     "note": "HarmonyOS; the confirmation before a folder removal always describes the choice it carries out; tick, cancel and Notices filter fixes; About shows the released version; the standard build asks for the Personal folder once; no published binary (picker build signed with the one-year development certificate, installed on the test device only). Device check on the same commit: 80 of 80 choice changes, 10 of 10 cancels, one real removal in each direction exact and restored. Not proven: Notices filter with two reasons at once. Known, not new: renaming a synced local file to a name with a backslash or control character removes its Dropbox copy without a notice (recoverable from Dropbox's deleted files); about 6% of one core in idle bursts"
+  },
+  {
+    "version": "0.4.111",
+    "source_tag": "v0.4.111",
+    "source_commit": "dbe8715e6b2cd6fdf2a1eeb778bcea153b391aef",
+    "date": "2026-12-22",
+    "files": {
+      "SyncShark-Setup-v0.4.111-x64.exe": "ace0c827383a4d21e1b2c264efe7c8c2df0c237770622d395195f74c8e13a9a0",
+      "SyncShark-Setup-v0.4.111-arm64.exe": "954d1348efd4cf48c7a89dedd823275d6e86dacf6f74a90f168abc7e9195d278"
+    },
+    "ci": "https://github.com/massdex/sync-shark-public/actions/runs/51091389007",
+    "review": {
+      "verdict": "GREEN"
+    }
   }
 ]
