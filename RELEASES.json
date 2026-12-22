@@ -569,5 +569,17 @@
       "note": "one open finding, a one-time reset of theme, status icons and bin days; accepted by the owner before release"
     },
     "note": "HarmonyOS; backup and restore; app settings kept in settings.json; optional picker build; files removed while waiting to upload no longer retried; no published binary (picker build signed with the one-year development certificate, installed on the test device only). Device trial on the same commit: update, backup, certificate change, restore, reboot, 5,050 vanishing files, 54,968-entry check and 120 changes passed. Not tested: loss of folder access, change back to the full-disk package. Known: about 6% of one core in idle bursts; one-sided untick does not sync first"
+  },
+  {
+    "version": "0.4.109",
+    "source_tag": "harmonyos-v0.4.109",
+    "source_commit": "e65b36cd75d97e5b2d353ec94f90336a6071afd9",
+    "date": "2026-12-22",
+    "files": {},
+    "ci": "local (private repository, no hosted CI): both build variants, all repository checks exit 0, node --test 3149/3149 on a clean checkout of 6f84481167dc7611e6fbb4249321c0e88c72930e (tree 08c63c73a0cf9420b3c3a79dbe48dac7b87d495e = merged main tree)",
+    "review": {
+      "verdict": "GREEN"
+    },
+    "note": "HarmonyOS; the confirmation before a folder removal always describes the choice it carries out; tick, cancel and Notices filter fixes; About shows the released version; the standard build asks for the Personal folder once; no published binary (picker build signed with the one-year development certificate, installed on the test device only). Device check on the same commit: 80 of 80 choice changes, 10 of 10 cancels, one real removal in each direction exact and restored. Not proven: Notices filter with two reasons at once. Known, not new: renaming a synced local file to a name with a backslash or control character removes its Dropbox copy without a notice (recoverable from Dropbox's deleted files); about 6% of one core in idle bursts"
   }
 ]
