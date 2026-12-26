@@ -622,5 +622,17 @@
     "review": {
       "verdict": "GREEN"
     }
+  },
+  {
+    "version": "0.4.110",
+    "source_tag": "harmonyos-v0.4.110",
+    "source_commit": "b865c5034fc761cdc7519d233a83b785bb126402",
+    "date": "2026-12-26",
+    "files": {},
+    "ci": "local (private repository, no hosted CI): both build variants, all eight repository checks exit 0, contract tests 6178/6178 in 220 files on 4b95d961cf0fefbf27738506af0e8e9664d1a817 (tree 0b0311fd420389e7bd91cd7b2003391360f2fcf0 = merged main tree); both packages built from ace997193e181130f75a976e963b902b00d13dfa, whose app sources are the same",
+    "review": {
+      "verdict": "GREEN"
+    },
+    "note": "HarmonyOS; the version of the same round as Windows and Android; no published binary (picker build signed with the one-year development certificate, installed on the test device only). Known limit: When you turn a folder back on with \"Respect deletes\", Sync Shark may be unable to read or watch that folder or a folder inside it, or to read an individual file. For affected files that were in sync before you turned the folder off, your choice of winning side does not apply. When syncing resumes, the version edited since the last sync wins. If both changed, the newer version wins, or Dropbox wins if the times are equal or unreliable. A replaced copy goes to the recovery bin on this device or stays in Dropbox history for as long as Dropbox keeps it."
   }
 ]
