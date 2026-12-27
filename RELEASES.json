@@ -646,5 +646,19 @@
       "verdict": "GREEN"
     },
     "note": "HarmonyOS; no published binary (picker build signed with the one-year development certificate, installed on the test device only). Known limit: When you turn a folder back on with \"Respect deletes\", Sync Shark may be unable to read or watch that folder or a folder inside it, or to read an individual file. For affected files that were in sync before you turned the folder off, your choice of winning side does not apply. When syncing resumes, the version edited since the last sync wins. If both changed, the newer version wins, or Dropbox wins if the times are equal or unreliable. A replaced copy goes to the recovery bin on this device or stays in Dropbox history for as long as Dropbox keeps it."
+  },
+  {
+    "version": "0.4.114",
+    "source_tag": "v0.4.114",
+    "source_commit": "5d8280becead9dceb9000b4b67dc8a67aa58490c",
+    "date": "2026-12-27",
+    "files": {
+      "SyncShark-Setup-v0.4.114-x64.exe": "0aff20c2020be31f192c1726b185d24e50a88d5a2d9cb89201b254d017d3a4cb",
+      "SyncShark-Setup-v0.4.114-arm64.exe": "596887194e6b11ab6c70f9f8ba03cbf3877ba5c3dbadd63756d2dba672efe4df"
+    },
+    "ci": "https://github.com/massdex/sync-shark-public/actions/runs/52083660532",
+    "review": {
+      "verdict": "GREEN"
+    }
   }
 ]
