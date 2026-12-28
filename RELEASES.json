@@ -687,5 +687,17 @@
     "review": {
       "verdict": "GREEN"
     }
+  },
+  {
+    "version": "0.4.112",
+    "source_tag": "harmonyos-v0.4.112",
+    "source_commit": "e8641f51b90b15582bcbe8cd1a3940f2c8742178",
+    "date": "2026-12-28",
+    "files": {},
+    "ci": "local (private repository, no hosted CI): both build variants, all eight repository checks exit 0, contract tests 9467/9468 in 228 files on 3ed80cbb43b50c2680bcf4d284ee6d16f0846420 (tree 2bdf78a9f716eda9b135202df1d5126a83321966 = merged main tree); the one other test failed in its fixture because the SDK signing tool refuses to write over a signed file left by an earlier run; in a clean folder the file passes (16/16)",
+    "review": {
+      "verdict": "GREEN"
+    },
+    "note": "HarmonyOS; the version of the same round as Windows 0.4.115; no published binary (picker build signed with the one-year development certificate, installed on the test device only). This version changes the format of the sync database. After it, 0.4.111 keeps the database and the settings but does not start syncing; do not go back to 0.4.110 or older, which can delete the settings and the record of the folder pairs."
   }
 ]
