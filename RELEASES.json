@@ -711,5 +711,19 @@
       "verdict": "GREEN"
     },
     "note": "HarmonyOS; no published binary (picker build signed with the one-year development certificate, installed on the test device only). The format of the sync database is that of 0.4.112 (version 8). 0.4.113 was never installed or published; its changes are in this version."
+  },
+  {
+    "version": "0.4.116",
+    "source_tag": "v0.4.116",
+    "source_commit": "d318f5d1458a503a0a5a8e8b44b7c035d049356f",
+    "date": "2026-12-29",
+    "files": {
+      "SyncShark-Setup-v0.4.116-x64.exe": "f330ba960da7d93fd1f55d57d5e6d38bce4d94f08512598fedb0fad85eb4570c",
+      "SyncShark-Setup-v0.4.116-arm64.exe": "6d20fc4ea9b70cc0d8a763ab7a57c0721b2873370283aa5d4751e24e20abcca3"
+    },
+    "ci": "https://github.com/massdex/sync-shark-public/actions/runs/52418797666",
+    "review": {
+      "verdict": "GREEN"
+    }
   }
 ]
