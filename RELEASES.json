@@ -738,5 +738,17 @@
     "review": {
       "verdict": "GREEN"
     }
+  },
+  {
+    "version": "0.4.116",
+    "source_tag": "harmonyos-v0.4.116",
+    "source_commit": "a2aa6e60ec037928a1a76d9ca89227c05f660fc5",
+    "date": "2026-12-29",
+    "files": {},
+    "ci": "local (private repository, no hosted CI): both build variants, all eight repository checks exit 0, contract tests 9731/9735 in 228 files on b18ad67b6b61aed5ac2769beac2ef967213aaee7; the four others were new tests whose fixture lacked a function, corrected in 062739785fc5f35e0b59ceac1be9eba0eafd8f36 (tree 75c7f769854675124adce14e1c55cd76662b60ff = merged main tree), which differs in that one test line only; there the whole file passes (86/86)",
+    "review": {
+      "verdict": "GREEN"
+    },
+    "note": "HarmonyOS; no published binary (picker build signed with the one-year development certificate, installed on the test device only). The format of the sync database is that of 0.4.112 (version 8). 0.4.115 was installed on the test device and never published; its changes are in this version. The packages were built from b18ad67b6b61aed5ac2769beac2ef967213aaee7; the released commit 062739785fc5f35e0b59ceac1be9eba0eafd8f36 adds one corrected line in one test file and nothing else."
   }
 ]
