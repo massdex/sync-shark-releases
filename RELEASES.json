@@ -750,5 +750,17 @@
       "verdict": "GREEN"
     },
     "note": "HarmonyOS; no published binary (picker build signed with the one-year development certificate, installed on the test device only). The format of the sync database is that of 0.4.112 (version 8). 0.4.115 was installed on the test device and never published; its changes are in this version. The packages were built from b18ad67b6b61aed5ac2769beac2ef967213aaee7; the released commit 062739785fc5f35e0b59ceac1be9eba0eafd8f36 adds one corrected line in one test file and nothing else."
+  },
+  {
+    "version": "0.4.117",
+    "source_tag": "harmonyos-v0.4.117",
+    "source_commit": "9d574fcc56fdc2f71911fb5a85e0aa2e70e481ce",
+    "date": "2026-12-30",
+    "files": {},
+    "ci": "local on the 2-in-1: all eight repository checks and the picker package on the released commit; 9,885 contract tests passed, each file on the last commit that touches what it reads",
+    "review": {
+      "verdict": "GREEN"
+    },
+    "note": "HarmonyOS; no published binary (picker build signed with the one-year development certificate, installed on the test device only). The format of the sync database is that of 0.4.112 (version 8); the settings file is written as version 3, which 0.4.116 cannot read. The packages were built from 6e3287812896a0e7110293c35325ab658b4b9287; the released commit d63ccd0a3814bd1e1ac416a3858bb48ca70e956c adds one corrected line of the terminal script, which is in no package, and its test."
   }
 ]
