@@ -776,5 +776,18 @@
     "review": {
       "verdict": "GREEN"
     }
+  },
+  {
+    "version": "0.1.13",
+    "source_tag": "android-v0.1.13",
+    "source_commit": "e5417711701d3fa844a417c52d76fa3edf1f7dee",
+    "date": "2026-12-31",
+    "files": {
+      "SyncShark-Android-v0.1.13.apk": "134eef13312349cbd236ec44d387b7c91a911623494eb3e7e4706b200ee66a9e"
+    },
+    "ci": "https://github.com/massdex/sync-shark-public/actions/runs/53051200908",
+    "review": {
+      "verdict": "GREEN"
+    }
   }
 ]
